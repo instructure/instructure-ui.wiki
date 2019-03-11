@@ -1,1 +1,1 @@
-Welcome to the instructure-ui wiki!
+- [Upgrading to Instructure UI 6.0](https://github.com/instructure/instructure-ui/wiki/Upgrading-to-Instructure-UI-6.0)
