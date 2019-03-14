@@ -1,4 +1,4 @@
-Instructure UI 6 will be released some time in April 2019. This release will focus solely on deprecations. Nearly all of the changes necessary to move to InstUI 6 can be done before you upgrade. Pease look for warnings in your browser and read through this document.
+Instructure UI 6 will be released some time in April 2019. This release will focus solely on deprecations. Nearly all of the changes necessary to move to InstUI 6 can be done before you upgrade. Please look for warnings in your browser and read through this document.
 
 ## Packages
 
